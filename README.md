@@ -4,9 +4,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF99&center=true&vCenter=true&width=750&lines=Technology+Enthusiast+%F0%9F%92%BB;Computer+History+Lover+%F0%9F%95%B9%EF%B8%8F;Exploring+the+Evolution+of+Computing;Backend+Developer+%E2%9A%99%EF%B8%8F;Curious+Mind.+Infinite+Possibilities." alt="Typing animation"/>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B36,100:00FF99&height=180&section=header&text=TECHNOLOGY%20%26%20HISTORY&fontSize=30&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Technology and History Banner"/>
-</p>
+
+![Technology and History](https://capsule-render.vercel.app/api?type=wave&color=0:000000,50:003B36,100:00FF99&height=180&section=header&text=TECHNOLOGY%20AND%20HISTORY&fontSize=30&fontColor=FFFFFF&animation=fadeIn)
+
 
 
 <p align="center">
