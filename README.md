@@ -103,25 +103,6 @@ Some of the technologies and historical milestones that fascinate me:
 - 🐧 Linux and open-source culture
 - 🌐 ARPANET and the origins of the Internet
 
----
-
-## 📊 My GitHub Universe
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00FF99&icon_color=00FF99&text_color=FFFFFF"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00FF99&text_color=FFFFFF"/>
-</p>
-
----
-
-## 🐍 Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" width="100%"/>
-</p>
-
----
-
 ## 🧠 My Philosophy
 
 ```text
