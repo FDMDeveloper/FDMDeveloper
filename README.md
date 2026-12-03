@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B36,100:00FF99&height=180&section=header&text=TECHNOLOGY%20%26%20HISTORY&fontSize=30&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B36,100:00FF99&height=180&section=header&text=TECHNOLOGY%20%26%20HISTORY&fontSize=30&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Technology and History Banner"/>
 </p>
 
 
